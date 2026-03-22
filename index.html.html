@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Adding a custom dark theme similar to modern portfolios */
+        body { background-color: #0f172a; color: #f8fafc; font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="antialiased selection:bg-indigo-500 selection:text-white">
+
+    <nav class="fixed w-full z-50 top-0 backdrop-blur-md bg-slate-900/80 border-b border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-tighter">MyPortfolio.</a>
+            <div class="space-x-6 text-sm font-medium text-slate-300">
+                <a href="#profile" class="hover:text-white transition">Profile</a>
+                <a href="#experience" class="hover:text-white transition">Experience</a>
+                <a href="#projects" class="hover:text-white transition">Projects</a>
+                <a href="#contact" class="hover:text-white transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-4 pt-32 pb-16 space-y-32">
+        
+        <section id="hero" class="space-y-6 pt-10">
+            <img src="profile.jpg" alt="Avatar" class="w-20 h-20 rounded-full border-2 border-indigo-500 object-cover">
+            <h1 class="text-5xl md:text-6xl font-bold tracking-tight">
+                Hey! I'm <span class="text-indigo-400">Kushagra</span> <br/>
+                Software Developer.
+            </h1>
+            <p class="text-lg text-slate-400 max-w-2xl">
+                I craft modern web experiences with React, Next.js, Node.js, and modern CSS. Passionate about building polished UI experiences and exploring AI integrations.
+            </p>
+            <div class="pt-4">
+                <a href="#contact" class="px-6 py-3 bg-indigo-500 hover:bg-indigo-600 text-white rounded-full font-medium transition inline-flex items-center gap-2">
+                    Let's Talk
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+        <div class="mt-8 space-y-4">
+    <h2 class="text-xl font-semibold text-indigo-400">About Me</h2>
+    <p class="text-slate-400 leading-relaxed">
+        I am a B.Tech student with a strong interest in Web Development. 
+        I love turning complex problems into simple, beautiful, and intuitive designs. 
+        Currently, I am honing my skills in HTML, CSS, and Tailwind to build 
+        modern web experiences. When I'm not coding, you can find me exploring new technologies 
+        or working on creative projects.
+    </p>
+    <div class="mt-10">
+    <h3 class="text-xl font-semibold text-indigo-400 mb-6 italic">My Tech Stack</h3>
+    <div class="flex flex-wrap gap-4">
+        <span class="px-5 py-2.5 bg-slate-800/60 border border-slate-700 rounded-xl text-slate-300 text-sm font-medium hover:border-indigo-500 hover:text-white transition-all hover:-translate-y-1 shadow-sm">
+            HTML5
+        </span>
+        <span class="px-5 py-2.5 bg-slate-800/60 border border-slate-700 rounded-xl text-slate-300 text-sm font-medium hover:border-blue-500 hover:text-white transition-all hover:-translate-y-1 shadow-sm">
+            CSS3
+        </span>
+        <span class="px-5 py-2.5 bg-slate-800/60 border border-slate-700 rounded-xl text-slate-300 text-sm font-medium hover:border-cyan-400 hover:text-white transition-all hover:-translate-y-1 shadow-sm">
+            Tailwind CSS
+        </span>
+        <span class="px-5 py-2.5 bg-slate-800/60 border border-slate-700 rounded-xl text-slate-300 text-sm font-medium hover:border-yellow-400 hover:text-white transition-all hover:-translate-y-1 shadow-sm">
+            JavaScript
+        </span>
+        <span class="px-5 py-2.5 bg-slate-800/60 border border-slate-700 rounded-xl text-slate-300 text-sm font-medium hover:border-orange-500 hover:text-white transition-all hover:-translate-y-1 shadow-sm">
+            Git & GitHub
+        </span>
+    </div>
+</div>
+</section>
+</div>
+
+        <section id="experience" class="space-y-8">
+            <h2 class="text-2xl font-bold border-b border-slate-800 pb-2">education</h2>
+            <div class="space-y-6">
+                <div class="flex flex-col md:flex-row md:justify-between md:items-center p-4 rounded-xl hover:bg-slate-800/50 transition border border-transparent hover:border-slate-800">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-slate-800 rounded-lg flex items-center justify-center font-bold text-indigo-400">C1</div>
+                        <div>
+                            <h3 class="font-semibold text-lg">collage</h3>
+                            <p class="text-sm text-slate-400">btech</p>
+                        </div>
+                    </div>
+                    <span class="text-sm text-slate-500 mt-2 md:mt-0">Oct 2025 - Present</span>
+                
+            </div>
+        </section>
+<section class="space-y-6">
+    <h2 class="text-2xl font-bold border-b border-slate-800 pb-2 text-indigo-400">Skills</h2>
+    <div class="flex flex-wrap gap-3">
+        <div class="px-4 py-2 bg-slate-800/50 border border-slate-700 rounded-xl text-slate-300 font-medium hover:border-indigo-500/50 transition">HTML5</div>
+        <div class="px-4 py-2 bg-slate-800/50 border border-slate-700 rounded-xl text-slate-300 font-medium hover:border-indigo-500/50 transition">Tailwind CSS</div>
+        <div class="px-4 py-2 bg-slate-800/50 border border-slate-700 rounded-xl text-slate-300 font-medium hover:border-indigo-500/50 transition">VS Code</div>
+        <div class="px-4 py-2 bg-slate-800/50 border border-slate-700 rounded-xl text-slate-300 font-medium hover:border-indigo-500/50 transition">Responsive Design</div>
+        <div class="px-4 py-2 bg-slate-800/50 border border-slate-700 rounded-xl text-slate-300 font-medium hover:border-indigo-500/50 transition">Git/GitHub</div>
+    </div>
+</section>
+        <section id="projects" class="space-y-8">
+            <h2 class="text-2xl font-bold border-b border-slate-800 pb-2">Selected Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <div class="bg-slate-800/40 rounded-2xl p-6 border border-slate-800 hover:border-indigo-500/50 transition group">
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-indigo-400 transition">DevConnect</h3>
+
+<p class="text-slate-400 text-sm mb-6">A freelance coding platform where clients post jobs and developers apply.</p>
+
+<div class="flex flex-wrap gap-2 mb-6">
+    <span class="text-xs px-2 py-1 bg-slate-800 text-slate-300 rounded-md">HTML</span>
+    <span class="text-xs px-2 py-1 bg-slate-800 text-slate-300 rounded-md">Tailwind CSS</span>
+    <span class="text-xs px-2 py-1 bg-slate-800 text-slate-300 rounded-md">JavaScript</span>
+</div>
+
+<a href="https://devconnect-tkmi.vercel.app/" target="_blank" class="text-sm font-medium text-indigo-400 hover:text-indigo-300">View Project ➔</a>
+                </div>
+
+                
+
+            </div>
+        </section>
+
+        <section id="contact" class="space-y-6 bg-slate-800/30 p-8 rounded-3xl border border-slate-800 text-center">
+            <div class="flex justify-center mb-6">
+    <span class="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 shadow-lg shadow-emerald-500/5">
+        <span class="relative flex h-2 w-2 mr-3">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+        </span>
+        Available for new projects
+    </span>
+</div>
+            <h2 class="text-3xl font-bold">Ready to work together?</h2>
+            <div class="mt-12 p-8 bg-slate-800/40 border border-indigo-500/30 rounded-3xl text-center">
+    <div class="mb-4 text-3xl">📅</div>
+    <h3 class="text-xl font-bold text-white mb-2">Schedule a Meeting</h3>
+    <p class="text-slate-400 mb-6 text-sm">Book a 30-minute call with me directly.</p>
+    
+    <a href="https://cal.com/kushgra-singh-cuu6c6/30min" target="_blank" 
+       class="inline-block bg-indigo-600 hover:bg-indigo-500 text-white px-8 py-3 rounded-xl font-semibold transition-all shadow-lg shadow-indigo-500/20 hover:scale-105">
+        Book Appointment
+    </a>
+</div>
+            <p class="text-slate-400">I'm currently available for freelance work and full-time opportunities.</p>
+             <div class="pt-4">
+                <a href="mailto:kuwarkushgra@gmail.com" class="text-indigo-400 font-semibold text-lg hover:underline">
+    kuwarkushgra@gmail.com
+</a>
+                </a>
+            </div>
+            <div class="flex justify-center gap-8 mt-10 border-t border-slate-800/50 pt-8">
+    <a href="https://www.linkedin.com/in/kushgra-singh-95a2533b9?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="text-slate-400 hover:text-indigo-400 font-medium transition-colors">LinkedIn</a>
+    <a href="https://github.com/kuwarkushgra-byte" target="_blank" class="text-slate-400 hover:text-indigo-400 font-medium transition-colors">GitHub</a>
+    <a href="https://www.instagram.com/kuushagrra?igsh=MXJhOWZ4ZTcxYTNuag==" target="_blank" class="text-slate-400 hover:text-pink-400 font-medium transition-colors">Instagram</a>
+</div>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-8 text-slate-500 text-sm border-t border-slate-800">
+        <p>&copy; 2026 kuwar kushagra. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
